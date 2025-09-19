@@ -6,7 +6,15 @@
  */
 
 import { NewAppScreen } from '@react-native/new-app-screen';
-import { StatusBar, StyleSheet, useColorScheme, View } from 'react-native';
+import Icon from 'react-native-vector-icons/Ionicons';
+
+import {
+  StatusBar,
+  StyleSheet,
+  useColorScheme,
+  View,
+  Text,
+} from 'react-native';
 import {
   SafeAreaProvider,
   useSafeAreaInsets,
@@ -18,7 +26,11 @@ function App() {
   return (
     <SafeAreaProvider>
       <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
-      <AppContent />
+      {/* <AppContent /> */}
+      <View>
+        <Text>Hello World</Text>
+        <Icon name="home-outline" size={40} color="blue" />
+      </View>
     </SafeAreaProvider>
   );
 }
